@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature's Grandeur | Premium Image Slider</title>
+    <meta name="description" content="A breathtaking collection of 15 nature images in a modern, automatic carousel.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+        <section class="slider-container" id="main-slider" aria-label="Nature Image Carousel">
+            <div class="slider-wrapper">
+                <div class="slide active">
+                    <img src="image1.png" alt="Modern Architecture at Sunset">
+                    <div class="slide-content">
+                        <h2>Sleek Perspectives</h2>
+                        <p>Experience the beauty of modern architectural design.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="image2.png" alt="Misty Mountain Landscape">
+                    <div class="slide-content">
+                        <h2>Serene Escapes</h2>
+                        <p>Rediscover tranquility in nature's grandest views.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="image3.png" alt="Abstract Neon Art">
+                    <div class="slide-content">
+                        <h2>Futuristic Energy</h2>
+                        <p>Explore the vibrant intersections of light and digital art.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="image4.png" alt="Tropical Beach Paradise">
+                    <div class="slide-content">
+                        <h2>Tropical Bliss</h2>
+                        <p>Unwind on the pristine shores of your next getaway.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="image5.png" alt="Majestic Waterfall">
+                    <div class="slide-content">
+                        <h2>Hidden Cascades</h2>
+                        <p>Listen to the rhythm of falling water in a lush jungle.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="image6.png" alt="Golden Desert Dunes">
+                    <div class="slide-content">
+                        <h2>Desert Gold</h2>
+                        <p>Wander through the timeless sea of golden sand.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="image7.png" alt="Snowy Forest Twilight">
+                    <div class="slide-content">
+                        <h2>Frozen Silence</h2>
+                        <p>Embrace the calm of a world blanketed in white.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="image8.png" alt="Rolling Green Hills">
+                    <div class="slide-content">
+                        <h2>Tuscan Dreams</h2>
+                        <p>Find peace among the sun-drenched hills of Italy.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="image9.png" alt="Vibrant Autumn Forest">
+                    <div class="slide-content">
+                        <h2>Autumn's Palette</h2>
+                        <p>Celebrate the kaleidoscope of colors in the fall.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="image10.png" alt="Vibrant Coral Reef">
+                    <div class="slide-content">
+                        <h2>Ocean Treasures</h2>
+                        <p>Dive into the vibrant life beneath the waves.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="image11.png" alt="Starry Night over Lake">
+                    <div class="slide-content">
+                        <h2>Starlit Reflections</h2>
+                        <p>Gaze at the infinite wonders of the night sky.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="image12.png" alt="Lavender Fields at Sunrise">
+                    <div class="slide-content">
+                        <h2>Lavender Haze</h2>
+                        <p>Breathe in the fragrance of endless purple fields.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="image13.png" alt="Northern Lights">
+                    <div class="slide-content">
+                        <h2>Celestial Dance</h2>
+                        <p>Witness the ethereal beauty of the aurora borealis.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="image14.png" alt="Grand Canyon Horizon">
+                    <div class="slide-content">
+                        <h2>Ancient Echoes</h2>
+                        <p>Stand on the edge of time at the Grand Canyon.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="image15.png" alt="Zen Bamboo Forest">
+                    <div class="slide-content">
+                        <h2>Bamboo Path</h2>
+                        <p>Find your balance in the serene groves of Kyoto.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Controls -->
+            <button class="nav-btn prev" id="prev-btn" aria-label="Previous Slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <button class="nav-btn next" id="next-btn" aria-label="Next Slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+
+            <!-- Indicators (Generated via JS) -->
+            <div class="indicators" id="indicators"></div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
